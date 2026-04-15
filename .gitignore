@@ -1,0 +1,21 @@
+# Google OAuth credentials and tokens — never commit these
+credentials.json
+token_*.json
+*.token.json
+
+# Local account registry
+accounts.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Local setup notes
+SETUP.md
